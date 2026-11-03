@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Light in the Web</title>
+<style>
+/* Light in the Web – shared stylesheet */
+:root{--card:#fff;--night:#14213d;--deep:#0c1428;--gold:#f2b84b;--glow:#ffe3a1;--paper:#f6f8fb;--ink:#1c2433;--mute:#5b6678}
+*{box-sizing:border-box}
+body{margin:0;font:1.05rem/1.7 Georgia,"Times New Roman",serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,nav,button,.btn{font-family:"Trebuchet MS",Verdana,sans-serif}
+a{color:var(--night)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header.site{background:var(--deep);color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.5rem;padding:.8rem 5%}
+header.site strong{color:var(--gold);font-family:"Trebuchet MS",sans-serif}
+nav a{color:#dfe6f3;text-decoration:none;margin-right:1rem;padding:.2rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a.here{color:#fff;border-color:var(--gold)}
+.hero{background:radial-gradient(circle at 50% -10%,var(--glow) 0,var(--gold) 12%,var(--night) 55%,var(--deep) 100%);color:#fff;text-align:center;padding:5rem 8% 4rem}
+.hero h1{font-size:clamp(2rem,6vw,3.6rem);margin:0 0 .5rem;line-height:1.1}
+.hero p{max-width:40rem;margin:0 auto;color:#e8edf7}
+main{max-width:62rem;margin:0 auto;padding:2.5rem 5%}
+h2{color:var(--night);font-size:1.7rem;margin-top:2.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem}
+.card{background:var(--card);border-left:5px solid var(--gold);padding:1.2rem 1.4rem;box-shadow:0 2px 8px rgba(20,33,61,.12)}
+.card h3{margin-top:0;color:var(--night)}
+blockquote{margin:2rem 0;padding:1rem 1.5rem;background:var(--night);color:#fff;border-radius:0 1.5rem 0 1.5rem;font-style:italic}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{padding:.7rem;border:1px solid #d5dbe6;text-align:left}
+th{background:var(--night);color:#fff}
+.btn,button{display:inline-block;background:var(--gold);color:var(--deep);border:0;padding:.7rem 1.5rem;font-weight:bold;font-size:1rem;text-decoration:none;border-radius:2rem;cursor:pointer}
+.btn:hover,button:hover{background:var(--glow)}
+form label{display:block;margin:1rem 0 .3rem;font-weight:bold}
+form input,form textarea{width:100%;padding:.7rem;border:2px solid #b9c2d3;border-radius:.4rem;font:inherit}
+.login{max-width:26rem;margin:-2rem auto 3rem;background:var(--card);padding:2rem;border-radius:1rem;box-shadow:0 8px 24px rgba(0,0,0,.25);position:relative}
+footer{background:var(--deep);color:#c5cee0;text-align:center;padding:1.5rem 5%;font-size:.9rem}
+footer em{color:var(--gold)}
+@media(max-width:600px){nav a{display:inline-block;margin-bottom:.3rem}}
+
+.pg{display:none}.pg:target,.pg.on{display:block}
+html{scroll-behavior:smooth}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0f1626;--ink:#e6ebf5;--card:#1a2542;--mute:#a9b4c9}
+a{color:var(--glow)}h2,.card h3{color:var(--glow)}th,td{border-color:#2c3a5e}}
+
+</style>
+</head>
+<body>
+<div class="pg" id="p-login">
+<section class="hero"><h1>Light in the Web</h1>
+<p>"You are the light of the world." &ndash; Matthew 5:14<br>Una ang Ginoo. God First.</p></section>
+<main>
+<form class="login" onsubmit="location.hash='reflection';return false">
+<h2 style="margin-top:0">Welcome back</h2>
+<label for="u">Username</label>
+<input id="u" name="username" type="text" required autocomplete="username">
+<label for="p">Password</label>
+<input id="p" name="password" type="password" required autocomplete="current-password">
+<p><button type="submit">Log in</button></p>
+<p>New here? <a href="#reflection">Continue as guest</a></p>
+</form>
+</main>
+<footer><p><em>Una ang Ginoo</em> &middot; Made by Dicken O. Dabu &middot; BSCS &middot; Year 1, Section 31 &middot; HTML Coding I.</p></footer>
+</div>
+<div class="pg" id="p-reflection">
+<header class="site"><strong>Light in the Web</strong>
+<nav aria-label="Main"><a href="#reflection" class="here">Reflection</a><a href="#service">Community Service</a><a href="#portfolio">Portfolio</a><a href="#learn">Digital Ethics</a><a href="#faith-tech">Faith &amp; Tech</a><a href="#login">Log out</a></nav></header>
+<section class="hero"><h1>Walking in the Light Online</h1><p>Notes on faith, integrity, and what I choose to post.</p></section>
+<main>
+<h2>Why I Put God First on the Internet</h2>
+<p>Every post, comment, and share is a small choice. I want my choices online to match what I believe: honesty, kindness, and respect for others. When I log in, I ask one question: <em>does this bring light or does it add noise?</em></p>
+<blockquote>"Let your light shine before others, that they may see your good deeds." &ndash; Matthew 5:16</blockquote>
+<h2>My Three Promises</h2>
+<div class="grid">
+<div class="card"><h3>Integrity</h3><p>I will not copy, cheat, or pretend to be someone I am not.</p></div>
+<div class="card"><h3>Kindness</h3><p>I will pause before I reply, and speak words that build up.</p></div>
+<div class="card"><h3>Responsibility</h3><p>I will check facts before I share and protect other people's privacy.</p></div>
+</div>
+<h2>Write Your Own Reflection</h2>
+<form action="#" method="post">
+<label for="r">What does being a light online mean to you?</label>
+<textarea id="r" rows="5"></textarea>
+<p><button type="button">Save my thought</button></p>
+</form>
+</main>
+<footer><p><em>Una ang Ginoo</em> &middot; God First. Made by Dicken O. Dabu &middot; BSCS &middot; Year 1, Section 31 &middot; HTML Coding I.</p></footer>
+</div>
+<div class="pg" id="p-service">
+<header class="site"><strong>Light in the Web</strong>
+<nav aria-label="Main"><a href="#reflection">Reflection</a><a href="#service" class="here">Community Service</a><a href="#portfolio">Portfolio</a><a href="#learn">Digital Ethics</a><a href="#faith-tech">Faith &amp; Tech</a><a href="#login">Log out</a></nav></header>
+<section class="hero"><h1>Light a Candle, Lift a Neighbor</h1><p>Our school and parish outreach: small acts that make a big difference.</p></section>
+<main>
+<h2>Featured Initiative: Bantay Kalikasan Clean-Up</h2>
+<p>Join students, teachers, and parishioners as we clean our barangay creek and plant trees. Bring gloves, a water bottle, and a willing heart. Caring for creation is part of putting God first.</p>
+<table>
+<caption style="text-align:left;padding:.5rem 0"><strong>Event details</strong></caption>
+<tr><th>When</th><td>Saturday, 7:00 AM [edit date]</td></tr>
+<tr><th>Where</th><td>Barangay covered court [edit place]</td></tr>
+<tr><th>Bring</th><td>Gloves, sack, water, hat</td></tr>
+<tr><th>Contact</th><td>[name and number]</td></tr>
+</table>
+<h2>How You Can Help</h2>
+<div class="grid">
+<div class="card"><h3>Volunteer</h3><p>Give three hours of your Saturday.</p></div>
+<div class="card"><h3>Donate</h3><p>Share food packs, sacks, or seedlings.</p></div>
+<div class="card"><h3>Spread the word</h3><p>Invite one friend and share this page kindly.</p></div>
+</div>
+<h2>Sign Up</h2>
+<form action="#" method="post">
+<label for="n">Full name</label><input id="n" type="text">
+<label for="e">Email</label><input id="e" type="email">
+<p><button type="button">Count me in</button></p>
+</form>
+</main>
+<footer><p><em>Una ang Ginoo</em> &middot; God First. Made by Dicken O. Dabu &middot; BSCS &middot; Year 1, Section 31 &middot; HTML Coding I.</p></footer>
+</div>
+<div class="pg" id="p-portfolio">
+<header class="site"><strong>Light in the Web</strong>
+<nav aria-label="Main"><a href="#reflection">Reflection</a><a href="#service">Community Service</a><a href="#portfolio" class="here">Portfolio</a><a href="#learn">Digital Ethics</a><a href="#faith-tech">Faith &amp; Tech</a><a href="#login">Log out</a></nav></header>
+<section class="hero"><h1>Dicken O. Dabu: Student, Builder, Light-Bearer</h1><p>Built to show my work, my goals, and the values behind them.</p></section>
+<main>
+<h2>About Me</h2>
+<p>I am Dicken O. Dabu, a first-year BSCS student (Section 31). I am learning HTML and CSS so I can use technology to serve others. My guiding verse is Matthew 5:14.</p>
+<h2>My Guiding Values</h2>
+<ul><li>God first in everything I make</li><li>Honest work, no shortcuts</li><li>Service before recognition</li></ul>
+<h2>My Work</h2>
+<div class="grid">
+<div class="card"><h3>This Website</h3><p>A five-page project on faith and responsible digital life.</p></div>
+<div class="card"><h3>[Project 2]</h3><p>Describe something you made and what you learned.</p></div>
+<div class="card"><h3>[Project 3]</h3><p>Describe a school, church, or community activity you joined.</p></div>
+</div>
+<h2>My Goals</h2>
+<ol><li>Finish this course with honesty and excellence.</li><li>Build a web page for our parish or school.</li><li>Teach one classmate what I learned.</li></ol>
+</main>
+<footer><p><em>Una ang Ginoo</em> &middot; God First. Made by Dicken O. Dabu &middot; BSCS &middot; Year 1, Section 31 &middot; HTML Coding I.</p></footer>
+</div>
+<div class="pg" id="p-learn">
+<header class="site"><strong>Light in the Web</strong>
+<nav aria-label="Main"><a href="#reflection">Reflection</a><a href="#service">Community Service</a><a href="#portfolio">Portfolio</a><a href="#learn" class="here">Digital Ethics</a><a href="#faith-tech">Faith &amp; Tech</a><a href="#login">Log out</a></nav></header>
+<section class="hero"><h1>Be Kind. Be True. Be Careful.</h1><p>A short guide to honest and respectful behavior online.</p></section>
+<main>
+<h2>Three Everyday Digital Habits</h2>
+<div class="grid">
+<div class="card"><h3>Online kindness</h3><p>Before you comment, ask: Is it true? Is it kind? Is it needed? Disagree without insulting.</p></div>
+<div class="card"><h3>Honesty in creation</h3><p>Credit your sources. Do not copy another person's work or images without permission.</p></div>
+<div class="card"><h3>Protecting others</h3><p>Do not share private photos, messages, or rumors. Report bullying to a trusted adult.</p></div>
+</div>
+<h2>Do and Don't</h2>
+<table>
+<tr><th>Do</th><th>Don't</th></tr>
+<tr><td>Verify before sharing</td><td>Spread unchecked news</td></tr>
+<tr><td>Encourage others</td><td>Mock or shame</td></tr>
+<tr><td>Cite your sources</td><td>Plagiarize</td></tr>
+<tr><td>Use strong passwords</td><td>Share your login</td></tr>
+</table>
+<h2>Quick Check</h2>
+<p>You see a classmate's embarrassing photo being shared. What should you do?</p>
+<details><summary>Show the answer</summary><p>Do not share it. Tell the classmate and a teacher or trusted adult, and help stop the spread.</p></details>
+</main>
+<footer><p><em>Una ang Ginoo</em> &middot; God First. Made by Dicken O. Dabu &middot; BSCS &middot; Year 1, Section 31 &middot; HTML Coding I.</p></footer>
+</div>
+<div class="pg" id="p-faith-tech">
+<header class="site"><strong>Light in the Web</strong>
+<nav aria-label="Main"><a href="#reflection">Reflection</a><a href="#service">Community Service</a><a href="#portfolio">Portfolio</a><a href="#learn">Digital Ethics</a><a href="#faith-tech" class="here">Faith &amp; Tech</a><a href="#login">Log out</a></nav></header>
+<section class="hero"><h1>Technology as a Lamp, Not a Distraction</h1><p>Ways a phone and a keyboard can spread hope.</p></section>
+<main>
+<h2>Using Tech to Spread Good</h2>
+<div class="grid">
+<div class="card"><h3>Share a verse</h3><p>Post a short Scripture with a kind note for someone who needs it today.</p></div>
+<div class="card"><h3>Livestream Mass</h3><p>Help elderly and sick parishioners join prayer from home.</p></div>
+<div class="card"><h3>Organize help</h3><p>Use group chats to gather donations and volunteers.</p></div>
+</div>
+<blockquote>"Your word is a lamp for my feet, a light on my path." &ndash; Psalm 119:105</blockquote>
+<h2>A Daily Digital Prayer</h2>
+<p>Lord, guide my hands and my words online. Help me post with truth, comment with love, and use my devices to bring others closer to You. Amen.</p>
+<h2>My Positivity Challenge</h2>
+<ol><li>Send one encouraging message today.</li><li>Share one verse or uplifting post.</li><li>Spend 30 minutes offline in prayer or with family.</li></ol>
+<p><a class="btn" href="#reflection">Back to my reflection</a></p>
+</main>
+<footer><p><em>Una ang Ginoo</em> &middot; God First. Made by Dicken O. Dabu &middot; BSCS &middot; Year 1, Section 31 &middot; HTML Coding I.</p></footer>
+</div>
+<script>
+function show(){var h=(location.hash||"#login").slice(1),t=document.getElementById("p-"+h)||document.getElementById("p-login");
+document.querySelectorAll(".pg").forEach(function(e){e.classList.remove("on")});t.classList.add("on");window.scrollTo(0,0);
+document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("here",a.getAttribute("href")==="#"+h)})}
+window.addEventListener("hashchange",show);show();
+</script>
+</body>
+</html>
